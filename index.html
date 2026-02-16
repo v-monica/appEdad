@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>APP Edad</title>
+</head>
+<body>
+    <main>
+        <div id="calendar">
+            <div class="inputCalendar">
+                <h3>DAY</h3>
+            <input type="number" id="day"  placeholder="DD">
+            </div>
+
+            <div class="inputCalendar">
+                <h3>MONTH</h3>
+            <input type="number" id="month"  placeholder="MM">
+            </div>
+
+            <div class="inputCalendar">
+                <h3>YEAR</h3>
+            <input type="number" id="year"  placeholder="YYYY">
+            </div>
+        </div>  
+
+       <div id="boton-container">
+          <button id="btnSuma">
+                <svg xmlns="http://www.w3.org/2000/svg" width="46" height="44" viewBox="0 0 46 44">
+                    <g fill="none" stroke="#FFF" stroke-width="2">
+                        <path d="M1 22.019C8.333 21.686 23 25.616 23 44M23 44V0M23 44c0-18.384 14.667-22.314 22-21.981"/>
+                    </g>
+                </svg>
+            </button>
+        </div> 
+        
+        <div id="contenedorResultado">
+            <p><span  id="años">--</span>years</p>
+            <p ><span id="meses">--</span>months</p>
+            <p><span  id="dias">--</span>days</p>
+
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

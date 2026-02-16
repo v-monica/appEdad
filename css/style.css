@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,700;1,400;1,800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    background-color: hsl(0, 0%, 94%);
+    font-family: 'Poppins', sans-serif;
+}
+
+main {
+    background-color: white;
+    width: 600px;
+    height: auto;
+    min-height: 380px;
+    border-radius: 20px 20px 150px 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 40px 
+}
+
+#calendar {
+    display: flex;
+    gap: 18px;
+    text-align: center;
+    margin-left: 25px;
+    margin-top: 20px;
+    margin-bottom: 0;
+    
+
+}
+
+ h3 {
+    color: hsl(0, 1%, 44%);
+    font-size: 10px;
+    font-weight: 400;
+    text-align: left;
+}
+
+input{
+    padding: 10px;
+    max-width: 100px;
+    color: hsl(0, 0%, 8%); 
+    font-weight: 800;
+    border: 1px solid hsl(0, 0%, 86%);
+    font-size: 20px;
+    border-radius: 5px;
+    
+}
+
+input:hover {
+    cursor: pointer;
+    border: 1px solid hsl(259, 100%, 65%);
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+input:focus {
+  border-color: hsl(259, 100%, 65%);
+  outline: none;
+}
+
+.inputCalendar {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    padding-bottom: 25px; 
+}
+
+
+small {
+  display: block;
+  margin-top: 5px;
+  font-size: 10px;
+  color: hsl(0, 68%, 70%);
+  visibility: hidden; 
+  transition: visibility 0.3s, opacity 0.3s;
+}
+
+
+.input-error {
+  border: 1px solid hsl(0, 68%, 70%);
+}
+
+.label-error {
+  color: hsl(0, 68%, 70%);
+}
+
+.error {
+  visibility: visible; 
+  opacity: 1;
+}
+
+
+#boton-container {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+    margin: -10px 0;
+    
+}
+
+#boton-container::before {
+    content: "";
+    position: absolute;
+    left: 25px;
+    right: 20px; 
+    height: 1px;
+    background-color: hsla(0, 0%, 86%, 0.63);
+    z-index: 1;
+}
+
+#btnSuma {
+    background-color: hsl(259, 100%, 65%);
+    border: none;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+    transition: background-color 0.3s;
+}
+
+
+
+#btnSuma:hover {
+    cursor: pointer;
+    background-color: hsl(0, 0%, 8%); 
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#btnSuma:focus {
+    background-color: hsl(0, 0%, 8%); 
+    outline: none;
+}
+
+#btnSuma svg {
+    width: 35px;
+    height: auto;
+}
+
+
+#contenedorResultado {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    text-align: left;
+    margin-left: 25px;
+    margin-top: 10px;
+    gap: 0;
+}
+
+#contenedorResultado p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 60px; 
+    font-weight: 900; 
+    font-style: italic; 
+    line-height: 1.0; 
+    color: hsl(0, 0%, 8%); 
+    text-align: left;
+}
+
+#contenedorResultado span {
+    color: hsl(259, 100%, 65%); 
+    letter-spacing: -2px; 
+    margin-right: 10px;
+}
+
+
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+@media (max-width: 780px) {
+    body {
+    
+        height: auto;
+        min-height: 100vh;
+        padding: 40px 0;
+    }
+
+    main {
+        width: 80%;
+        max-width: 500px;
+        height: 300px;
+        min-height: 550px; 
+        padding: 40px 30px;
+        border-radius: 25px 25px 100px 25px; 
+        display: flex;
+        flex-direction: column;
+    }
+
+    #calendar {
+        margin-left: 0;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .inputCalendar {
+        text-align: left;
+    }
+
+    input {
+        max-width: 90px;
+        font-size: 20px;
+        padding: 15px;
+        color: hsl(0, 0%, 8%);;
+    }
+
+   
+    #boton-container {
+        justify-content: center;  
+        padding-right: 0;
+        margin: 20px 0;
+    }
+
+    #boton-container::before {
+        left: 0;
+        right: 0;
+    }
+
+    #btnSuma {
+        width: 80px;
+        height: 80px;
+    }
+
+    
+    #contenedorResultado {
+        margin-left: 0;
+       justify-content: left;
+    }
+
+    #contenedorResultado p {
+        font-size: 55px; 
+        line-height: 1.1;
+    }
+}
